@@ -1,5 +1,9 @@
 # Case 1
 
+  **TestRunner*   was the old name of the Agent
+
+
+
 The agent is running near the SUT. There the test runner can execute SUT actions:
 - restart SUT
 - copy files
