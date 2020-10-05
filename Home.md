@@ -55,3 +55,33 @@ Annotate MyCustomAgentApp main class with:
         ... add your other custom controllers and configs here
 })
 ```
+
+Optionally add your custom controllers to the swagger.
+```java
+@Configuration
+public class Swagger2DocumentationConfig {
+
+    ApiInfo apiInfo() {
+        return new ApiInfoBuilder()
+                .title("agent")
+                .description("Custom Agent will run custom commands")
+                .termsOfServiceUrl("")
+                .version("4.0.8")
+                .contact(new Contact("Catalin Dinuta", "", "cdinuta@example.com"))
+                .build();
+    }
+
+    @Bean
+    public Docket customImplementationForAgent() {
+        return new Docket(DocumentationType.SWAGGER_2)
+                .select()
+                .apis(RequestHandlerSelectors.basePackage("com.example.api")) //your api package where your controllers resides
+                .build()
+                .groupName("agent")
+                .directModelSubstitute(org.threeten.bp.LocalDate.class, java.sql.Date.class)
+                .directModelSubstitute(org.threeten.bp.OffsetDateTime.class, java.util.Date.class)
+                .apiInfo(apiInfo());
+    }
+
+}
+```
