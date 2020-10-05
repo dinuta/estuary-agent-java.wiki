@@ -9,7 +9,8 @@ Add maven dependency.
 </dependency>
 ```
 
-Make your own service main method. 
+Make your own main class for your custom service.
+
 ```java
 @SpringBootApplication
 @EnableEurekaClient
