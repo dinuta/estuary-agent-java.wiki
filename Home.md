@@ -1,5 +1,14 @@
 ## Integrate dependency into your custom microservice
 
+Add maven dependency.
+```maven
+<dependency>
+    <groupId>com.github.dinuta.estuary</groupId>
+    <artifactId>agent</artifactId>
+    <version>4.0.8</version>
+</dependency>
+```
+
 Make your own service main method. 
 ```java
 @SpringBootApplication
