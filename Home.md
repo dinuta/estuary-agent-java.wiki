@@ -1,4 +1,4 @@
-## Library integration
+## Integrate dependency into your custom microservice
 
 Make your own service main method. 
 ```java
