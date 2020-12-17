@@ -5,7 +5,7 @@ Add maven dependency.
 <dependency>
     <groupId>com.github.dinuta.estuary</groupId>
     <artifactId>agent</artifactId>
-    <version>4.0.8</version>
+    <version>4.1.0</version>
 </dependency>
 ```
 
@@ -50,7 +50,8 @@ Annotate MyCustomAgentApp main class with:
         "com.github.dinuta.estuary.agent",
         "com.github.dinuta.estuary.agent.api",
         "com.github.dinuta.estuary.agent.configuration",
-        "com.github.dinuta.estuary.agent.component"
+        "com.github.dinuta.estuary.agent.component",
+        "com.github.dinuta.estuary.agent.handler"
        
         ... add your other custom controllers and configs here
 })
